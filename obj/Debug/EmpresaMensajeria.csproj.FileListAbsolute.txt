@@ -1,0 +1,10 @@
+C:\Users\UCA40418\Music\EmpresaMensajeria\obj\Debug\EmpresaMensajeria.csproj.AssemblyReference.cache
+C:\Users\UCA40418\Music\EmpresaMensajeria\obj\Debug\EmpresaMensajeria.csproj.CoreCompileInputs.cache
+C:\Users\UCA40418\Music\EmpresaMensajeria\bin\Debug\EmpresaMensajeria.exe.config
+C:\Users\UCA40418\Music\EmpresaMensajeria\bin\Debug\EmpresaMensajeria.exe
+C:\Users\UCA40418\Music\EmpresaMensajeria\bin\Debug\EmpresaMensajeria.pdb
+C:\Users\UCA40418\Music\EmpresaMensajeria\bin\Debug\Claases.dll
+C:\Users\UCA40418\Music\EmpresaMensajeria\bin\Debug\Claases.pdb
+C:\Users\UCA40418\Music\EmpresaMensajeria\obj\Debug\EmpresaM.7D986A3B.Up2Date
+C:\Users\UCA40418\Music\EmpresaMensajeria\obj\Debug\EmpresaMensajeria.exe
+C:\Users\UCA40418\Music\EmpresaMensajeria\obj\Debug\EmpresaMensajeria.pdb
